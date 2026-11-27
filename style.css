@@ -1,0 +1,163 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #072a4e;
+    color: #1e293b;
+    min-height: 100vh;
+}
+
+
+header {
+    background: linear-gradient(135deg, #0f172a, #1e40af);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 4px solid #38bdf8;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+header p {
+    color: #448ee8;
+    font-size: 16px;
+}
+
+
+main {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+
+.consulta,
+.ficha {
+    background-color: #8ea5ef;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+h2 {
+    color: #0d0129;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+
+#mensagem {
+    color: #016bff;
+    font-size: 15px;
+    margin-bottom: 22px;
+    line-height: 1.6;
+}
+
+
+button {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+button:hover {
+    background: linear-gradient(135deg, #1d4ed8, #1e40af);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.3);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+
+.ficha h2 {
+    padding-bottom: 18px;
+    border-bottom: 1px solid #0049a9;
+}
+
+
+.informacao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 0;
+    border-bottom: 1px solid #2e5882;
+}
+
+.informacao:last-child {
+    border-bottom: none;
+}
+
+.informacao strong {
+    color: hsl(210, 90%, 76%);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.informacao p {
+    color: #dcdee3;
+    font-size: 15px;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+
+.informacao:hover {
+    background-color: #688bfd;
+}
+
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    main {
+        margin: 25px auto;
+        padding: 0 15px;
+    }
+
+    .consulta,
+    .ficha {
+        padding: 22px;
+        border-radius: 12px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .informacao {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .informacao p {
+        text-align: left;
+    }
+
+    button {
+        width: 100%;
+    }
+
