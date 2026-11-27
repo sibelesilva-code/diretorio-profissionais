@@ -1,0 +1,18 @@
+4: Registre sua compreensão
+
+A: Quais campos você precisou mudar em relação ao exemplo de publicações?
+
+Precisei mudar os campos de nome, usuário, e-mail, telefone e site para receber os dados da API.
+
+B: O que mudou na ficha quando você trocou o ID de 1 para 2?
+
+Ao trocar o ID de 1 para 2, os dados do profissional mudaram, pois a API retornou outro usuário.
+
+C: Qual linha do seu código coloca o nome recebido dentro da página?
+
+ A linha nome.textContent = profissionais.name; coloca o nome recebido dentro da página.
+
+  OQUE EU CONSEGUI ENTENDER:
+Com esse código, aprendi a consultar dados de uma API usando JavaScript,
+verificar se a consulta foi bem-sucedida com if e else, utilizar o return para encerrar a função e exibir informações do profissional na página,
+ como nome, e-mail e telefone.
